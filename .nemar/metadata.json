@@ -1,0 +1,88 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Stefan Wiens": {
+      "orcid": "0000-0003-4531-4313"
+    },
+    "Erik van Berlekom": {},
+    "Malina Szychowska": {
+      "orcid": "0000-0002-5807-6855"
+    },
+    "Rasmus Eklund": {
+      "orcid": "0000-0001-9924-5486"
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.17045/sthlmuni.7016369.v2",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1016/j.neulet.2017.01.001",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "10.3389/fpsyg.2019.01970",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001142",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001142",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.17605/osf.io/ewg9x",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    }
+  ],
+  "title": "Open data: Frequency mismatch negativity and visual load",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "2.18 GB (50 files)"
+  ],
+  "formats": [
+    ".bdf",
+    ".json",
+    ".tsv",
+    ".yml"
+  ],
+  "description": "Raw EEG recordings from a study testing whether visual perceptual load (high vs. low) affects the auditory frequency mismatch negativity (MMN). EEG was recorded with a Biosemi system at 1024 Hz while visual load was manipulated, and event-related potentials were computed from the data. This BIDS conversion contains 49 BDF recordings, labelled as tasks, from the original open data release.",
+  "methods_description": "EEG was recorded with a Biosemi system at 1024 Hz while visual perceptual load (high and low) was manipulated. The original release processed the data with FieldTrip in MATLAB, and the main task was run with Python and PsychoPy. The BIDS conversion copies the BDF files without changing the signal and anonymises only the header fields.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "mismatch negativity"
+    },
+    {
+      "term": "visual perceptual load"
+    },
+    {
+      "term": "event-related potentials"
+    },
+    {
+      "term": "auditory perception"
+    },
+    {
+      "term": "attention"
+    }
+  ],
+  "source_hash": "9c43935094e9ba3463fe0bec14bfba3018ef61952c8d54d4fa0382e4d77b80cf"
+}

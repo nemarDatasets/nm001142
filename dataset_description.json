@@ -1,0 +1,28 @@
+{
+  "Name": "Open data: Frequency mismatch negativity and visual load",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Stefan Wiens",
+    "Erik van Berlekom",
+    "Malina Szychowska",
+    "Rasmus Eklund"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.17045/sthlmuni.7016369.v2",
+      "URL": "https://su.figshare.com/articles/Open_data_Frequency_mismatch_negativity_and_visual_load/7016369"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1016/j.neulet.2017.01.001",
+    "https://su.figshare.com/articles/Open_data_Frequency_mismatch_negativity_and_visual_load/7016369",
+    "https://doi.org/10.3389/fpsyg.2019.01970"
+  ],
+  "EthicsApprovals": [
+    "The study was approved by the Stockholm section of the Central Ethical Review Board in Sweden and was conducted in accordance with the guidelines in the Helsinki Declaration. (https://doi.org/10.1016/j.neulet.2017.01.001)"
+  ],
+  "Version": "1.0.1",
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}

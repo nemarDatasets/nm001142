@@ -1,0 +1,38 @@
+# Open data: Frequency mismatch negativity and visual load
+
+## What this dataset is
+
+BIDS (raw) EEG dataset: Open data: Frequency mismatch negativity and visual load. This deposit contains 1 participant(s); 49 EEG recording(s); task(s): fp01, fp02, fp03, fp04, fp05, fp06, fp07, fp08, fp09, fp10, fp11, fp12, fp13, fp14, fp15, fp17, fp18, fp19, fp20, fp21, fp22, fp23, fp24, fp25, fp26, fp27, fp28, fp29, fp30, fp31, fp32, fp33, fp34, fp35, fp36, fp37, fp38, fp39, fp40, fp41, fp42, fp43, fp44, fp45, fp46, fp47, fp48, fp49, fp50. Source record: https://su.figshare.com/articles/Open_data_Frequency_mismatch_negativity_and_visual_load/7016369.
+Wiens, S., van Berlekom, E., Szychowska, M., & Eklund, R. (2019). Visual Perceptual Load Does Not Affect the Frequency Mismatch Negativity. Frontiers in Psychology, 10(1970). doi:10.3389/fpsyg.2019.01970 We manipulated visual perceptual load (high and low load) while we recorded electroencephalography. Event-related potentials (ERPs) were computed from these data. OSF_*.pdf contains the preregistration at open science framework (osf). https://doi.org/10.17605/OSF.IO/EWG9X ERP_2019_rawdata_bdf.zip contains the raw eeg data files that were recorded with a biosemi system (www.biosemi.com). The files can be opened in matlab with the fieldtrip toolbox. https://www.mathworks.com/products/matlab.html http://www.fieldtriptoolbox.org/ ERP_2019_visual_load_fieldtrip_scripts.zip contains all the matlab scripts that were used to process the ERP data with the toolbox fieldtrip. http://www.fieldtriptoolbox.org/ ERP_2019_fieldtrip_mat_*.zip contain the final, preprocessed individual data files. They can be opened with matlab. ERP_2019_visual_load_python_scripts.zip contains the python scripts for the main task. They need python (https://www.python.org/) and psychopy (http://www.psychopy.org/) ERP
+
+This BIDS dataset contains 49 recordings (49 BDF) from 1 subject labels, 23.5 h of data in total (measured from the file headers).
+
+
+## Citation and contact
+
+Stefan Wiens, Erik van Berlekom, Malina Szychowska, Rasmus Eklund. "Open data: Frequency mismatch negativity and visual load". https://su.figshare.com/articles/Open_data_Frequency_mismatch_negativity_and_visual_load/7016369. This deposit is a signal-identical BIDS conversion of that release.
+
+## Source
+Upstream record: Open data: Frequency mismatch negativity and visual load, https://doi.org/10.17045/sthlmuni.7016369.v2 (CC-BY-4.0), retrieved 2026-12-05.
+Associated publication: https://doi.org/10.1016/j.neulet.2017.01.001
+Participant count: the upstream record text states no participant count; the 1 subject labels come from the upstream file and folder names, and no mapping of labels to participants was added or inferred.
+
+## What was converted
+- Every EEG/physiological recording in EDF, BDF, BrainVision or WFDB format found in the upstream record, one BIDS recording per upstream file. Subject, session, task and run labels come from the upstream file and folder names.
+- EDF/BDF files are copied unmodified (no filtering, resampling or channel removal); only the header date, patient and recording fields were anonymised.
+
+## What was left out
+Everything that is not a raw recording: stimulus files, analysis code, derived or preprocessed data, documents, spreadsheets and archives. See the upstream record above for those files. No per-subject demographics were added: `participants.tsv` lists the subject labels only.
+
+## Conversion
+
+Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars without altering the underlying signal values. Sidecar sampling frequency: 1024.0 Hz.
+
+## Licence and ethics status (2026-12-05)
+
+- Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
+- Ethics approvals recorded in dataset_description.json: The study was approved by the Stockholm section of the Central Ethical Review Board in Sweden and was conducted in accordance with the guidelines in the Helsinki Declaration. (https://doi.org/10.1016/j.neulet.2017.01.001).
+
+## At a glance
+
+- 1 participant(s); 49 EEG recording(s); task(s): fp01, fp02, fp03, fp04, fp05, fp06, fp07, fp08, fp09, fp10, fp11, fp12, fp13, fp14, fp15, fp17, fp18, fp19, fp20, fp21, fp22, fp23, fp24, fp25, fp26, fp27, fp28, fp29, fp30, fp31, fp32, fp33, fp34, fp35, fp36, fp37, fp38, fp39, fp40, fp41, fp42, fp43, fp44, fp45, fp46, fp47, fp48, fp49, fp50; device (sidecar): Biosemi; sampling 1024.0 Hz (conversion is signal-identical; details in Conversion above).

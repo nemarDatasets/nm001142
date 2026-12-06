@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Open data: Frequency mismatch negativity and visual load",
+  "description": "Raw BioSemi ActiveTwo EEG recordings from 49 healthy adults performing a visual task with concurrent auditory stimuli, used to test whether visual perceptual load affects the frequency mismatch negativity. Each participant completed eight blocks combining low or high visual load with an auditory oddball sequence (500 Hz deviant, 550 Hz standard) or an 8-tone random control sequence. The dataset includes event files and working-memory capacity scores, and mirrors the Stockholm University Figshare release.",
+  "methods_description": "EEG was recorded with a BioSemi ActiveTwo system at 1024 Hz from Fpz, Fz, Cz, Pz, nose tip, and left and right mastoid positions, plus a cheek EOG electrode and a Status trigger channel. Each participant completed 8 blocks of 367 simultaneous visual-cross and auditory-tone trials at a 500 ms SOA. Events were extracted from the trigger channel. Working memory capacity was assessed with the Operation Span task.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Stefan Wiens": {
       "orcid": "0000-0003-4531-4313"
@@ -13,16 +18,38 @@
       "orcid": "0000-0001-9924-5486"
     }
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "mismatch negativity"
+    },
+    {
+      "term": "perceptual load"
+    },
+    {
+      "term": "auditory oddball"
+    },
+    {
+      "term": "working memory capacity"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    },
+    {
+      "term": "Attention",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D001288"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.17045/sthlmuni.7016369.v2",
       "identifier_type": "DOI",
       "relation_type": "IsDerivedFrom"
-    },
-    {
-      "identifier": "10.1016/j.neulet.2017.01.001",
-      "identifier_type": "DOI",
-      "relation_type": "References"
     },
     {
       "identifier": "10.3389/fpsyg.2019.01970",
@@ -38,21 +65,13 @@
       "identifier": "https://nemar.org/dataset/nm001142",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "10.17605/osf.io/ewg9x",
-      "identifier_type": "DOI",
-      "relation_type": "References"
     }
   ],
-  "title": "Open data: Frequency mismatch negativity and visual load",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "2.18 GB (50 files)"
   ],
@@ -62,27 +81,5 @@
     ".tsv",
     ".yml"
   ],
-  "description": "Raw EEG recordings from a study testing whether visual perceptual load (high vs. low) affects the auditory frequency mismatch negativity (MMN). EEG was recorded with a Biosemi system at 1024 Hz while visual load was manipulated, and event-related potentials were computed from the data. This BIDS conversion contains 49 BDF recordings, labelled as tasks, from the original open data release.",
-  "methods_description": "EEG was recorded with a Biosemi system at 1024 Hz while visual perceptual load (high and low) was manipulated. The original release processed the data with FieldTrip in MATLAB, and the main task was run with Python and PsychoPy. The BIDS conversion copies the BDF files without changing the signal and anonymises only the header fields.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "mismatch negativity"
-    },
-    {
-      "term": "visual perceptual load"
-    },
-    {
-      "term": "event-related potentials"
-    },
-    {
-      "term": "auditory perception"
-    },
-    {
-      "term": "attention"
-    }
-  ],
-  "source_hash": "9c43935094e9ba3463fe0bec14bfba3018ef61952c8d54d4fa0382e4d77b80cf"
+  "source_hash": "17cc666a0c53b62d16720144889d1fc2b53fd61c60f7d9395bbeacf713942cc6"
 }

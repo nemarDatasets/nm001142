@@ -2,7 +2,7 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Open data: Frequency mismatch negativity and visual load",
-  "description": "Raw BioSemi ActiveTwo EEG recordings from 49 healthy adults performing a visual task with concurrent auditory stimuli, used to test whether visual perceptual load affects the frequency mismatch negativity. Each participant completed eight blocks combining low or high visual load with an auditory oddball sequence (500 Hz deviant, 550 Hz standard) or an 8-tone random control sequence. The dataset includes event files and working-memory capacity scores, and mirrors the Stockholm University Figshare release.",
+  "description": "Raw BioSemi ActiveTwo EEG recordings (49 participants, 1024 Hz) testing whether visual perceptual load (high vs. low) affects the auditory frequency mismatch negativity (MMN), accompanying Wiens, van Berlekom, Szychowska, & Eklund (2019, Frontiers in Psychology, 10:1970).",
   "methods_description": "EEG was recorded with a BioSemi ActiveTwo system at 1024 Hz from Fpz, Fz, Cz, Pz, nose tip, and left and right mastoid positions, plus a cheek EOG electrode and a Status trigger channel. Each participant completed 8 blocks of 367 simultaneous visual-cross and auditory-tone trials at a 500 ms SOA. Events were extracted from the trigger channel. Working memory capacity was assessed with the Operation Span task.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
@@ -73,7 +73,7 @@
     "eeg"
   ],
   "sizes": [
-    "2.18 GB (50 files)"
+    "2.18 GB (49 BDF files across 49 participants)"
   ],
   "formats": [
     ".bdf",

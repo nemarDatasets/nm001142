@@ -18,9 +18,8 @@
   ],
   "ReferencesAndLinks": [
     "https://doi.org/10.3389/fpsyg.2019.01970",
-    "https://doi.org/10.17045/sthlmuni.7016369.v2",
-    "https://osf.io/ewg9x"
+    "https://doi.org/10.17045/sthlmuni.7016369.v2"
   ],
-  "Version": "1.0.2",
+  "Version": "1.0.3",
   "HowToAcknowledge": "Please cite Wiens, van Berlekom, Szychowska, & Eklund (2019, Frontiers in Psychology, https://doi.org/10.3389/fpsyg.2019.01970) and the Stockholm University Figshare data release (https://doi.org/10.17045/sthlmuni.7016369.v2)."
 }

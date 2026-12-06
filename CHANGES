@@ -1,3 +1,6 @@
+1.0.3 2026-12-06
+  - Removed stale 10.1016/j.neulet.2017.01.001 and OSF StudyRegistration identifiers from .nemar/metadata.json and ReferencesAndLinks so license lineage resolves cleanly against Stockholm University Figshare 10.17045/sthlmuni.7016369.v2.
+
 1.0.2 2026-12-06
   - Split merged sub-MMN4_task-fp01..fp50 recordings into 49 individual participant directories (sub-fp01..sub-fp50, task-mmnvisualload; fp16 absent upstream due to equipment malfunction) and populated OSPAN working-memory capacity scores in participants.tsv from upstream results_wmc.csv.
   - Removed false 10.1016/j.neulet.2017.01.001 citation and borrowed ethics approval, cited Wiens et al. (2019, doi:10.3389/fpsyg.2019.01970) with verbatim Swedish Ethical Review Act / Stockholm University statutory exemption in README, pinned SourceDatasets DOI 10.17045/sthlmuni.7016369.v2 (Version '2'), and added CC-BY-4.0 LICENSE.

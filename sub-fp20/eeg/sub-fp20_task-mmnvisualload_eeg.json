@@ -1,0 +1,25 @@
+{
+  "TaskName": "mmnvisualload",
+  "Manufacturer": "BioSemi",
+  "PowerLineFrequency": 50,
+  "SamplingFrequency": 1024.0,
+  "SoftwareFilters": "n/a",
+  "RecordingDuration": 1672.9990234375,
+  "RecordingType": "continuous",
+  "EEGReference": "CMS/DRL",
+  "EEGGround": "CMS/DRL",
+  "EEGPlacementScheme": "10-20 (Fpz, Fz, Cz, Pz + nose tip Nz + P9/P10 cap mastoid approximations labeled M1/M2)",
+  "EEGChannelCount": 7,
+  "EOGChannelCount": 1,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 1,
+  "TaskDescription": "Simultaneous visual perceptual load cross-search task (low vs. high load) and task-irrelevant auditory frequency mismatch negativity (MMN) paradigm (oddball 500 Hz deviant / 550 Hz standard vs. 8-tone random control 500-974 Hz; 8 blocks x 367 trials at 500 ms SOA).",
+  "ManufacturersModelName": "ActiveTwo",
+  "HardwareFilters": {
+    "AntiAliasingLowpass": {
+      "CutoffFrequencyHz": 104
+    }
+  }
+}

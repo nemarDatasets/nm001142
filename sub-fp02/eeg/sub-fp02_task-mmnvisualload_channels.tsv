@@ -1,0 +1,10 @@
+name	type	units	low_cutoff	high_cutoff	description	sampling_frequency	status	status_description
+Nz	EEG	uV	n/a	104.0	Active nose-tip electrode recorded for offline re-referencing	1024	good	n/a
+Fpz	EEG	uV	n/a	104.0	Active 10-20 scalp EEG electrode (Fpz)	1024	good	n/a
+Fz	EEG	uV	n/a	104.0	Active 10-20 scalp EEG electrode (Fz)	1024	good	n/a
+Cz	EEG	uV	n/a	104.0	Active 10-20 scalp EEG electrode (Cz)	1024	good	n/a
+Pz	EEG	uV	n/a	104.0	Active 10-20 scalp EEG electrode (Pz)	1024	good	n/a
+M1	EEG	uV	n/a	104.0	Active cap electrode (P9, closest cap neighbor to left mastoid)	1024	good	n/a
+M2	EEG	uV	n/a	104.0	Active cap electrode (P10, closest cap neighbor to right mastoid)	1024	good	n/a
+Cheek	EOG	uV	n/a	104.0	Cheek electrooculogram electrode for eye-movement detection	1024	good	n/a
+Status	TRIG	n/a	n/a	104.0	BioSemi Status trigger channel (parallel port + Cedrus StimTracker)	1024	good	n/a

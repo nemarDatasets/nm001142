@@ -1,5 +1,14 @@
 {
   "participant_id": {
-    "Description": "Subject label taken from the upstream file or folder names"
+    "Description": "Participant identifier matching upstream fp01.bdf..fp50.bdf (fp16 excluded upstream due to equipment malfunction)."
+  },
+  "wmc_score": {
+    "Description": "Operation Span (OSPAN) absolute working-memory capacity span score from upstream results_wmc.csv."
+  },
+  "ospan_pcu": {
+    "Description": "Operation Span partial-credit unit (PCU) mean recall proportion across sequences (Wiens et al., 2019)."
+  },
+  "ospan_math_accuracy": {
+    "Description": "Proportion of correctly verified mathematical expressions during the OSPAN working-memory task."
   }
 }

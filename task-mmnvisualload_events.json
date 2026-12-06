@@ -1,0 +1,49 @@
+{
+  "onset": {
+    "Description": "Event onset in seconds from the start of the BDF recording.",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Impulse trigger transition duration (0 s).",
+    "Units": "s"
+  },
+  "sample": {
+    "Description": "Zero-based sample index at 1024 Hz corresponding to trigger transition."
+  },
+  "value": {
+    "Description": "Low-byte BioSemi Status trigger code from PsychoPy parallel port (MMN4_crosses.py) and Cedrus StimTracker.",
+    "Levels": {
+      "254": "Low visual load, oddball block: 500 Hz deviant tone + non-target visual cross",
+      "238": "Low visual load, oddball block: 500 Hz deviant tone + target visual cross",
+      "253": "Low visual load, oddball block: 550 Hz standard tone + non-target visual cross",
+      "237": "Low visual load, oddball block: 550 Hz standard tone + target visual cross",
+      "251": "Low visual load, control (8-tone random) block: 500 Hz critical control tone + non-target visual cross",
+      "235": "Low visual load, control (8-tone random) block: 500 Hz critical control tone + target visual cross",
+      "247": "Low visual load, control (8-tone random) block: non-500 Hz control tone (550-974 Hz) + non-target visual cross",
+      "231": "Low visual load, control (8-tone random) block: non-500 Hz control tone (550-974 Hz) + target visual cross",
+      "252": "High visual load, oddball block: 500 Hz deviant tone + non-target visual cross",
+      "236": "High visual load, oddball block: 500 Hz deviant tone + target visual cross",
+      "249": "High visual load, oddball block: 550 Hz standard tone + non-target visual cross",
+      "233": "High visual load, oddball block: 550 Hz standard tone + target visual cross",
+      "243": "High visual load, control (8-tone random) block: 500 Hz critical control tone + non-target visual cross",
+      "227": "High visual load, control (8-tone random) block: 500 Hz critical control tone + target visual cross",
+      "246": "High visual load, control (8-tone random) block: non-500 Hz control tone (550-974 Hz) + non-target visual cross",
+      "230": "High visual load, control (8-tone random) block: non-500 Hz control tone (550-974 Hz) + target visual cross",
+      "192": "Block start / pause marker",
+      "223": "Participant spacebar press / pause trigger",
+      "1": "Cedrus StimTracker / parallel-port composite trigger byte (1)",
+      "16": "Cedrus StimTracker / parallel-port composite trigger byte (16)",
+      "17": "Cedrus StimTracker / parallel-port composite trigger byte (17)",
+      "32": "Cedrus StimTracker / parallel-port composite trigger byte (32)",
+      "33": "Cedrus StimTracker / parallel-port composite trigger byte (33)",
+      "48": "Cedrus StimTracker / parallel-port composite trigger byte (48)",
+      "49": "Cedrus StimTracker / parallel-port composite trigger byte (49)",
+      "64": "Cedrus StimTracker / parallel-port composite trigger byte (64)",
+      "128": "Cedrus StimTracker / parallel-port composite trigger byte (128)",
+      "129": "Cedrus StimTracker / parallel-port composite trigger byte (129)"
+    }
+  },
+  "trial_type": {
+    "Description": "Human-readable condition/stimulus description mapped from MMN4_crosses.py trigger table."
+  }
+}

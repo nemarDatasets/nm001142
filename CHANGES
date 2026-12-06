@@ -1,3 +1,8 @@
+1.0.2 2026-12-06
+  - Split merged sub-MMN4_task-fp01..fp50 recordings into 49 individual participant directories (sub-fp01..sub-fp50, task-mmnvisualload; fp16 absent upstream due to equipment malfunction) and populated OSPAN working-memory capacity scores in participants.tsv from upstream results_wmc.csv.
+  - Removed false 10.1016/j.neulet.2017.01.001 citation and borrowed ethics approval, cited Wiens et al. (2019, doi:10.3389/fpsyg.2019.01970) with verbatim Swedish Ethical Review Act / Stockholm University statutory exemption in README, pinned SourceDatasets DOI 10.17045/sthlmuni.7016369.v2 (Version '2'), and added CC-BY-4.0 LICENSE.
+  - Retyped Cheek -> EOG, populated BioSemi ActiveTwo / 50 Hz / CMS-DRL / 104 Hz lowpass metadata across all 49 sidecars, and extracted 49 *_events.tsv files (+ task-mmnvisualload_events.json) from the BioSemi Status channel.
+
 1.0.1 2026-12-05
   - normalized SourceDatasets DOI to bare identifier.
   - added README citation section.

@@ -1,38 +1,20 @@
 # Open data: Frequency mismatch negativity and visual load
 
-## What this dataset is
+## Overview
 
-BIDS (raw) EEG dataset: Open data: Frequency mismatch negativity and visual load. This deposit contains 1 participant(s); 49 EEG recording(s); task(s): fp01, fp02, fp03, fp04, fp05, fp06, fp07, fp08, fp09, fp10, fp11, fp12, fp13, fp14, fp15, fp17, fp18, fp19, fp20, fp21, fp22, fp23, fp24, fp25, fp26, fp27, fp28, fp29, fp30, fp31, fp32, fp33, fp34, fp35, fp36, fp37, fp38, fp39, fp40, fp41, fp42, fp43, fp44, fp45, fp46, fp47, fp48, fp49, fp50. Source record: https://su.figshare.com/articles/Open_data_Frequency_mismatch_negativity_and_visual_load/7016369.
-Wiens, S., van Berlekom, E., Szychowska, M., & Eklund, R. (2019). Visual Perceptual Load Does Not Affect the Frequency Mismatch Negativity. Frontiers in Psychology, 10(1970). doi:10.3389/fpsyg.2019.01970 We manipulated visual perceptual load (high and low load) while we recorded electroencephalography. Event-related potentials (ERPs) were computed from these data. OSF_*.pdf contains the preregistration at open science framework (osf). https://doi.org/10.17605/OSF.IO/EWG9X ERP_2019_rawdata_bdf.zip contains the raw eeg data files that were recorded with a biosemi system (www.biosemi.com). The files can be opened in matlab with the fieldtrip toolbox. https://www.mathworks.com/products/matlab.html http://www.fieldtriptoolbox.org/ ERP_2019_visual_load_fieldtrip_scripts.zip contains all the matlab scripts that were used to process the ERP data with the toolbox fieldtrip. http://www.fieldtriptoolbox.org/ ERP_2019_fieldtrip_mat_*.zip contain the final, preprocessed individual data files. They can be opened with matlab. ERP_2019_visual_load_python_scripts.zip contains the python scripts for the main task. They need python (https://www.python.org/) and psychopy (http://www.psychopy.org/) ERP
+Raw BioSemi ActiveTwo BIDS-EEG dataset (`BIDS 1.10.0`, `DatasetType: raw`, `.bdf` at `1024.0 Hz`) mirroring the Stockholm University Figshare open data release (`https://doi.org/10.17045/sthlmuni.7016369.v2`, `Version 2`, `CC-BY-4.0`; OSF preregistration `https://osf.io/ewg9x`) accompanying Wiens, van Berlekom, Szychowska, & Eklund (2019, *Frontiers in Psychology*, `10`:`1970`, `https://doi.org/10.3389/fpsyg.2019.01970`).
 
-This BIDS dataset contains 49 recordings (49 BDF) from 1 subject labels, 23.5 h of data in total (measured from the file headers).
+- **Participants (`49` of `49` study & Figshare subjects):** `49` healthy adults (`sub-fp01` through `sub-fp50`, with `fp16` absent upstream because equipment malfunction prevented EEG recording in `1` recruited participant; `22` male, `27` female, aged `19`–`40` years, `M = 27.7`, `SD = 5.67`). Upstream files `fp01.bdf`..`fp50.bdf` (`fp` = Swedish *försöksperson*, participant) are organized one participant per BIDS folder (`sub-fp01`..`sub-fp50`) under `task-mmnvisualload`, with per-subject Operation Span working-memory capacity scores (`wmc_score`, `ospan_pcu`, `ospan_math_accuracy`) populated in `participants.tsv` from upstream `results_wmc.csv`.
+- **Recordings and events (`49` BDFs, `23.514987` hours total):** `1` continuous `.bdf` recording per participant (`8` blocks x `367` simultaneous visual-cross / auditory-tone trials at `500 ms` SOA, combining low vs. high visual perceptual load with auditory oddball `500 Hz` deviant / `550 Hz` standard vs. `8`-tone random control `500`–`974 Hz`). All `49` of `49` recordings carry `*_events.tsv` files (`task-mmnvisualload_events.json`) extracted from the BioSemi `Status` trigger channel using the exact parallel-port trigger table in upstream `MMN4_crosses.py`.
 
+## EEG acquisition and repository scope
 
-## Citation and contact
+- **Hardware & channels (`1024.0 Hz`, Stockholm University, `50 Hz` mains):** Recorded on a **BioSemi ActiveTwo** system (`CMS/DRL` internal reference/ground loop, `104 Hz` hardware low-pass filter) with `7` active EEG electrodes (`Fpz`, `Fz`, `Cz`, `Pz`, nose-tip `Nz` for offline re-referencing, and `M1`/`M2` corresponding to `64`-cap positions `P9`/`P10` approximating the left/right mastoids), `1` `Cheek` electrode (`EOG`), and `1` `Status` trigger channel (`TRIG`).
+- **Upstream derivatives & scripts:** Preprocessed FieldTrip `.mat` archives (`ERP_2019_fieldtrip_mat_*.zip`) and MATLAB/Python/R scripts remain available at `https://doi.org/10.17045/sthlmuni.7016369.v2`.
 
-Stefan Wiens, Erik van Berlekom, Malina Szychowska, Rasmus Eklund. "Open data: Frequency mismatch negativity and visual load". https://su.figshare.com/articles/Open_data_Frequency_mismatch_negativity_and_visual_load/7016369. This deposit is a signal-identical BIDS conversion of that release.
+## Citation, licence, and ethics (`2026-12-06`)
 
-## Source
-Upstream record: Open data: Frequency mismatch negativity and visual load, https://doi.org/10.17045/sthlmuni.7016369.v2 (CC-BY-4.0), retrieved 2026-12-05.
-Associated publication: https://doi.org/10.1016/j.neulet.2017.01.001
-Participant count: the upstream record text states no participant count; the 1 subject labels come from the upstream file and folder names, and no mapping of labels to participants was added or inferred.
-
-## What was converted
-- Every EEG/physiological recording in EDF, BDF, BrainVision or WFDB format found in the upstream record, one BIDS recording per upstream file. Subject, session, task and run labels come from the upstream file and folder names.
-- EDF/BDF files are copied unmodified (no filtering, resampling or channel removal); only the header date, patient and recording fields were anonymised.
-
-## What was left out
-Everything that is not a raw recording: stimulus files, analysis code, derived or preprocessed data, documents, spreadsheets and archives. See the upstream record above for those files. No per-subject demographics were added: `participants.tsv` lists the subject labels only.
-
-## Conversion
-
-Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars without altering the underlying signal values. Sidecar sampling frequency: 1024.0 Hz.
-
-## Licence and ethics status (2026-12-05)
-
-- Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
-- Ethics approvals recorded in dataset_description.json: The study was approved by the Stockholm section of the Central Ethical Review Board in Sweden and was conducted in accordance with the guidelines in the Helsinki Declaration. (https://doi.org/10.1016/j.neulet.2017.01.001).
-
-## At a glance
-
-- 1 participant(s); 49 EEG recording(s); task(s): fp01, fp02, fp03, fp04, fp05, fp06, fp07, fp08, fp09, fp10, fp11, fp12, fp13, fp14, fp15, fp17, fp18, fp19, fp20, fp21, fp22, fp23, fp24, fp25, fp26, fp27, fp28, fp29, fp30, fp31, fp32, fp33, fp34, fp35, fp36, fp37, fp38, fp39, fp40, fp41, fp42, fp43, fp44, fp45, fp46, fp47, fp48, fp49, fp50; device (sidecar): Biosemi; sampling 1024.0 Hz (conversion is signal-identical; details in Conversion above).
+- **Source dataset (`SourceDatasets`):** Stefan Wiens, Erik van Berlekom, Malina Szychowska, & Rasmus Eklund (2019). *Open data: Frequency mismatch negativity and visual load* (`Version 2`). Stockholm University Figshare, `https://doi.org/10.17045/sthlmuni.7016369.v2`.
+- **Associated publication:** Wiens, S., van Berlekom, E., Szychowska, M., & Eklund, R. (2019). *Frontiers in Psychology*, `10`:`1970`, `https://doi.org/10.3389/fpsyg.2019.01970` (preregistration: `https://osf.io/ewg9x`).
+- **Licence:** `CC-BY-4.0` (Creative Commons Attribution 4.0 International; see `LICENSE`).
+- **Ethics exemption (Swedish Ethical Review Act & Stockholm University regulations):** `EthicsApprovals` is omitted in `dataset_description.json` because formal ethics board approval was statutorily not required; as stated verbatim in Section *Materials and Methods — Participants* of Wiens et al. (2019, `https://doi.org/10.3389/fpsyg.2019.01970`): *"The study was carried out in agreement with Swedish legislation. The Ethical Review Act regulates research involving humans. It does not require explicit ethical approvals unless the law applies to a study. In this study, participants performed a visual task with background sounds while electroencephalography was recorded. No sensitive personal information was collected. Thus, no ethics approval was required as per national regulations and university regulations. All subjects gave written informed consent in accordance with the Declaration of Helsinki."*

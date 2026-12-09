@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Open data: Frequency mismatch negativity and visual load",
-  "description": "Raw BioSemi ActiveTwo EEG recordings from 49 healthy adults performing a visual task with a concurrent auditory oddball sequence, used to test whether visual perceptual load affects the frequency mismatch negativity. Each participant completed 8 blocks combining low or high visual load with a 500/550 Hz deviant-standard oddball or an 8-tone random control sequence. The dataset includes trigger-derived event files and Operation Span working-memory capacity scores.",
-  "methods_description": "EEG was recorded with a BioSemi ActiveTwo system at 1024 Hz from Fpz, Fz, Cz, Pz, a nose-tip reference and two mastoid-approximating sites (P9/P10), plus a cheek EOG electrode and a Status trigger channel. Each participant completed 8 blocks of 367 simultaneous visual-cross and auditory-tone trials at a 500 ms SOA. Events were extracted from the Status trigger channel using the parallel-port trigger table from the stimulus script. Working memory capacity was measured with the Operation Span task.",
+  "description": "Raw BioSemi ActiveTwo EEG recordings from 49 healthy adults performing a visual cross task with task-irrelevant auditory sequences. The study tested whether visual perceptual load (low vs. high) affects the frequency mismatch negativity, using an auditory oddball (500 Hz deviant, 550 Hz standard) and an 8-tone random control sequence. The dataset also includes Operation Span working-memory capacity scores and is a BIDS mirror of the Stockholm University Figshare release.",
+  "methods_description": "EEG was recorded with a BioSemi ActiveTwo system at 1024 Hz from Fpz, Fz, Cz, Pz, a nose-tip reference, and left and right mastoid-approximating sites, plus a cheek EOG electrode and a Status trigger channel. Each participant completed 8 blocks of 367 simultaneous visual-cross and auditory-tone trials at a 500 ms SOA. Events were extracted from the trigger channel.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -26,18 +26,16 @@
       "term": "mismatch negativity"
     },
     {
-      "term": "visual perceptual load"
+      "term": "perceptual load"
     },
     {
-      "term": "auditory deviance detection"
+      "term": "auditory oddball"
     },
     {
-      "term": "working memory capacity"
+      "term": "attention"
     },
     {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+      "term": "working memory"
     }
   ],
   "related_identifiers": [
@@ -73,8 +71,9 @@
   "formats": [
     ".bdf",
     ".json",
+    ".md",
     ".tsv",
     ".yml"
   ],
-  "source_hash": "e795bdea7e2f65a4b225fa482ae931a1c17108417414fe23a851575461463cb8"
+  "source_hash": "67dd734eb663d87d02ee920caf1dd791a10e3a65123f9c0a0a6b078b29063152"
 }

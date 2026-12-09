@@ -1,0 +1,22 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001142-blue)](https://doi.org/10.82901/nemar.nm001142)
+
+# Open data: Frequency mismatch negativity and visual load
+
+## Overview
+
+Raw BioSemi ActiveTwo BIDS-EEG dataset (`BIDS 1.10.0`, `DatasetType: raw`, `.bdf` at `1024.0 Hz`) mirroring the Stockholm University Figshare open data release (`https://doi.org/10.17045/sthlmuni.7016369.v2`, `Version 2`, `CC-BY-4.0`) accompanying Wiens, van Berlekom, Szychowska, & Eklund (2019, *Frontiers in Psychology*, `10`:`1970`, `https://doi.org/10.3389/fpsyg.2019.01970`).
+
+- **Participants (`49` of `49` study & Figshare subjects):** `49` healthy adults (`sub-fp01` through `sub-fp50`, with `fp16` absent upstream because equipment malfunction prevented EEG recording in `1` recruited participant; `22` male, `27` female, aged `19`–`40` years, `M = 27.7`, `SD = 5.67`). Upstream files `fp01.bdf`..`fp50.bdf` (`fp` = Swedish *försöksperson*, participant) are organized one participant per BIDS folder (`sub-fp01`..`sub-fp50`) under `task-mmnvisualload`, with per-subject Operation Span working-memory capacity scores (`wmc_score`, `ospan_pcu`, `ospan_math_accuracy`) populated in `participants.tsv` from upstream `results_wmc.csv`.
+- **Recordings and events (`49` BDFs, `23.514987` hours total):** `1` continuous `.bdf` recording per participant (`8` blocks x `367` simultaneous visual-cross / auditory-tone trials at `500 ms` SOA, combining low vs. high visual perceptual load with auditory oddball `500 Hz` deviant / `550 Hz` standard vs. `8`-tone random control `500`–`974 Hz`). All `49` of `49` recordings carry `*_events.tsv` files (`task-mmnvisualload_events.json`) extracted from the BioSemi `Status` trigger channel using the exact parallel-port trigger table in upstream `MMN4_crosses.py`.
+
+## EEG acquisition and repository scope
+
+- **Hardware & channels (`1024.0 Hz`, Stockholm University, `50 Hz` mains):** Recorded on a **BioSemi ActiveTwo** system (`CMS/DRL` internal reference/ground loop, `104 Hz` hardware low-pass filter) with `7` active EEG electrodes (`Fpz`, `Fz`, `Cz`, `Pz`, nose-tip `Nz` for offline re-referencing, and `M1`/`M2` corresponding to `64`-cap positions `P9`/`P10` approximating the left/right mastoids), `1` `Cheek` electrode (`EOG`), and `1` `Status` trigger channel (`TRIG`).
+- **Upstream derivatives & scripts:** Preprocessed FieldTrip `.mat` archives (`ERP_2019_fieldtrip_mat_*.zip`) and MATLAB/Python/R scripts remain available at `https://doi.org/10.17045/sthlmuni.7016369.v2`.
+
+## Citation, licence, and ethics (`2026-12-06`)
+
+- **Source dataset (`SourceDatasets`):** Stefan Wiens, Erik van Berlekom, Malina Szychowska, & Rasmus Eklund (2019). *Open data: Frequency mismatch negativity and visual load* (`Version 2`). Stockholm University Figshare, `https://doi.org/10.17045/sthlmuni.7016369.v2`.
+- **Associated publication:** Wiens, S., van Berlekom, E., Szychowska, M., & Eklund, R. (2019). *Frontiers in Psychology*, `10`:`1970`, `https://doi.org/10.3389/fpsyg.2019.01970` (hypotheses and methods preregistered on OSF prior to data collection).
+- **Licence:** `CC-BY-4.0` (Creative Commons Attribution 4.0 International; see `LICENSE`).
+- **Ethics exemption (Swedish Ethical Review Act & Stockholm University regulations):** `EthicsApprovals` is omitted in `dataset_description.json` because formal ethics board approval was statutorily not required; as stated verbatim in Section *Materials and Methods — Participants* of Wiens et al. (2019, `https://doi.org/10.3389/fpsyg.2019.01970`): *"The study was carried out in agreement with Swedish legislation. The Ethical Review Act regulates research involving humans. It does not require explicit ethical approvals unless the law applies to a study. In this study, participants performed a visual task with background sounds while electroencephalography was recorded. No sensitive personal information was collected. Thus, no ethics approval was required as per national regulations and university regulations. All subjects gave written informed consent in accordance with the Declaration of Helsinki."*

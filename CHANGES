@@ -1,3 +1,6 @@
+1.0.4 2026-12-15
+  - Bumped version and updated CHANGES date to 2026-12-15.
+
 1.0.3 2026-12-06
   - Removed stale 10.1016/j.neulet.2017.01.001 and OSF StudyRegistration identifiers from .nemar/metadata.json and ReferencesAndLinks so license lineage resolves cleanly against Stockholm University Figshare 10.17045/sthlmuni.7016369.v2.
 
